@@ -14,4 +14,4 @@ RUN pip install --no-cache-dir -r requirements.txt
 EXPOSE 8501
 
 # Step 6: Command to run the application using Streamlit
-CMD ["streamlit", "run", "URL_Detection.py"]
+CMD ["streamlit", "run", "app.py"]
